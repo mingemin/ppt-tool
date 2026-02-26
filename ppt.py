@@ -4,7 +4,7 @@ from pptx.util import Inches
 import io
 
 # 设置网页标题
-st.title("🚀 开发贴图：批量图片转PPT工具")
+st.title("🚀 批量图片转PPT工具")
 
 # 1. 文件上传组件 (支持多选)
 uploaded_files = st.file_uploader("请选择要上传的图片", type=['png', 'jpg', 'jpeg'], accept_multiple_files=True)
@@ -41,5 +41,6 @@ if uploaded_files:
             file_name="automatic_screenshots.pptx",
             mime="application/vnd.openxmlformats-officedocument.presentationml.presentation"
         )
+
 
         #
